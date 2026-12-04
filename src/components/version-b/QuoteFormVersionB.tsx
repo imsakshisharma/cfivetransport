@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import {
   Phone,
   Mail,
@@ -37,19 +38,31 @@ export const QuoteFormVersionB: React.FC = () => {
   };
 
   return (
-    <section id="quote" className="py-14 lg:py-20 bg-slate-50 text-slate-900 scroll-mt-10 border-b border-slate-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="quote" className="relative py-16 lg:py-22 bg-slate-950 text-white scroll-mt-10 border-b border-slate-800 overflow-hidden">
+      {/* Scenic Highway Background Image */}
+      <div className="absolute inset-0 z-0">
+        <Image
+          src="/images/service-highway.jpg"
+          alt="C Five Transport on the open highway"
+          fill
+          sizes="100vw"
+          className="object-cover object-center opacity-50"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/75 to-slate-950/60" />
+      </div>
+
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           {/* Left Column (5-col): Direct Contact */}
           <Reveal className="lg:col-span-5 space-y-5">
             <div className="space-y-2">
-              <p className="text-xs font-semibold uppercase tracking-wider text-amber-700">
+              <p className="text-xs font-semibold uppercase tracking-wider text-amber-400">
                 Get a Quote
               </p>
-              <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-950 leading-tight">
+              <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-tight">
                 Tell Andrew What You&apos;re Moving
               </h2>
-              <p className="text-sm text-slate-600 leading-relaxed">
+              <p className="text-sm text-slate-200 leading-relaxed">
                 Send your route details here or call/text directly. You&apos;ll always hear back straight from Andrew — no brokers or call centers.
               </p>
             </div>
@@ -57,9 +70,9 @@ export const QuoteFormVersionB: React.FC = () => {
             <div className="space-y-3">
               <a
                 href={`tel:${siteContent.brand.phone}`}
-                className="group flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-slate-300 hover:bg-slate-100/70 transition-all duration-200"
+                className="group flex items-center gap-4 p-4 rounded-2xl bg-white/95 backdrop-blur-md border border-white/20 shadow-lg hover:bg-white hover:-translate-y-0.5 transition-all duration-200"
               >
-                <div className="p-2.5 rounded-xl bg-slate-50 text-amber-700 border border-slate-200 shrink-0">
+                <div className="p-2.5 rounded-xl bg-slate-100 text-amber-700 border border-slate-200 shrink-0 group-hover:bg-slate-900 group-hover:text-white transition-colors">
                   <Phone className="w-5 h-5" />
                 </div>
                 <div>
@@ -74,9 +87,9 @@ export const QuoteFormVersionB: React.FC = () => {
 
               <a
                 href={`mailto:${siteContent.brand.email}`}
-                className="group flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-slate-300 hover:bg-slate-100/70 transition-all duration-200"
+                className="group flex items-center gap-4 p-4 rounded-2xl bg-white/95 backdrop-blur-md border border-white/20 shadow-lg hover:bg-white hover:-translate-y-0.5 transition-all duration-200"
               >
-                <div className="p-2.5 rounded-xl bg-slate-50 text-slate-800 border border-slate-200 shrink-0">
+                <div className="p-2.5 rounded-xl bg-slate-100 text-slate-800 border border-slate-200 shrink-0 group-hover:bg-slate-900 group-hover:text-white transition-colors">
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
@@ -90,21 +103,21 @@ export const QuoteFormVersionB: React.FC = () => {
               </a>
             </div>
 
-            <div className="p-5 rounded-2xl bg-white border border-slate-200 space-y-2">
-              <div className="text-xs font-bold text-slate-900">
+            <div className="p-5 rounded-2xl bg-slate-900/75 backdrop-blur-md border border-white/15 space-y-2">
+              <div className="text-xs font-bold text-white">
                 What to Expect:
               </div>
-              <ul className="text-xs space-y-1.5 text-slate-600">
+              <ul className="text-xs space-y-1.5 text-slate-200">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-slate-800 shrink-0" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-amber-400 shrink-0" />
                   <span>Clear, upfront quote with no surprise fees</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-slate-800 shrink-0" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-amber-400 shrink-0" />
                   <span>Direct phone updates and photos along the route</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-slate-800 shrink-0" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-amber-400 shrink-0" />
                   <span>Door-to-door pickup and delivery</span>
                 </li>
               </ul>
@@ -113,7 +126,7 @@ export const QuoteFormVersionB: React.FC = () => {
 
           {/* Right Column (7-col): Quote Form */}
           <Reveal className="lg:col-span-7" delay={100}>
-            <div className="p-6 sm:p-8 rounded-2xl bg-white border border-slate-200 shadow-xs">
+            <div className="p-6 sm:p-8 rounded-2xl bg-white/95 backdrop-blur-md text-slate-900 border border-white/20 shadow-2xl">
               {submitted ? (
                 <div className="py-10 text-center space-y-4 animate-in fade-in duration-300">
                   <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 mx-auto flex items-center justify-center">
