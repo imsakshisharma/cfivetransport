@@ -15,7 +15,7 @@ import { Testimonials } from "@/components/Testimonials";
 import { QuoteForm } from "@/components/QuoteForm";
 import { Footer } from "@/components/Footer";
 
-// Version B Layout Components (Clean Modern Light Logistics - Crisp White & Orange)
+// Version B Layout Components (Clean Light Personal Transport)
 import { HeaderVersionB } from "@/components/version-b/HeaderVersionB";
 import { HeroVersionB } from "@/components/version-b/HeroVersionB";
 import { AboutVersionB } from "@/components/version-b/AboutVersionB";
@@ -28,7 +28,7 @@ import { QuoteFormVersionB } from "@/components/version-b/QuoteFormVersionB";
 import { FooterVersionB } from "@/components/version-b/FooterVersionB";
 
 export default function Home() {
-  const [theme, setTheme] = useState<"version-a" | "version-b">("version-a");
+  const [theme, setTheme] = useState<"version-a" | "version-b">("version-b");
 
   return (
     <div data-theme={theme} className="min-h-screen flex flex-col bg-[var(--background)] transition-colors duration-200 w-full max-w-full overflow-x-hidden">

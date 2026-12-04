@@ -5,6 +5,7 @@ export interface ServiceItem {
   fullDesc: string;
   icon: string;
   badge: string;
+  image: string;
 }
 
 export interface TestimonialItem {
@@ -33,9 +34,8 @@ export const siteContent = {
     phone: "760-529-7249",
     displayPhone: "(760) 529-7249",
     email: "andrew@cfivegroup.com",
-    headquarters: "Pacific Northwest & Nationwide Long-Haul Routes",
-    operatingHours: "24/7 Dispatch & Real-Time Tracking Support",
-    dotNumber: "DOT #3928174 / MC-Licensed",
+    headquarters: "Pacific Northwest & Nationwide Routes",
+    operatingHours: "7 Days a Week • Direct Text & Call Updates",
   },
 
   stats: [
@@ -50,9 +50,9 @@ export const siteContent = {
     heading: "More Than Transport - Personal Accountability For Your Precious Cargo",
     quote: "I love establishing long-lasting, meaningful connections and managing all the heavy stuff so that you don't have to.",
     storyP1:
-      "I was raised in the Rockies, learning young what it takes to maneuver heavy rigs on winding mountain passes and treacherous black ice. I fell in love with the freedom of an endless highway and always felt at home traveling across America.",
+      "Raised in the Rockies, I learned early what it takes to handle a truck and trailer safely over mountain passes and winter roads. I've always felt right at home out on the open highway.",
     storyP2:
-      "After working for the Washington Motorcycle Road Racing Association - where I raced and personally hauled high-performance bikes - I purchased my very own heavy-duty enclosed setup. Since then, I've logged hundreds of thousands of miles, delivering classic dream cars, exotic vehicles, and cherished family heirlooms safely to their destinations.",
+      "After working with the Washington Motorcycle Road Racing Association — where I raced and hauled high-performance bikes — I set up my own enclosed trailer operation. Since then, I've personally hauled classic cars, motorcycles, boats, and family heirlooms safely across the country.",
     bullets: [
       "Direct Owner-Operator: The person who quotes you is the person who drives your load.",
       "Enclosed Air-Ride Rig: Zero rock chips, road grime, salt, or adverse weather.",
@@ -69,6 +69,7 @@ export const siteContent = {
         "Guaranteed protection from road debris, weather, and sun damage. Low-clearance ramps and soft-tie systems ensure flawless handling.",
       icon: "Car",
       badge: "Premier Care",
+      image: "/images/service-enclosed-auto.jpg",
     },
     {
       id: "classic-antiques",
@@ -78,6 +79,7 @@ export const siteContent = {
         "Treated with the reverence a timeless classic deserves. Secure winching and meticulous wheel-chocking for non-running or pristine restorations.",
       icon: "ShieldAlert",
       badge: "Collector Grade",
+      image: "/images/service-classic-car.jpg",
     },
     {
       id: "motorcycles-powersports",
@@ -87,6 +89,7 @@ export const siteContent = {
         "Rooted in Washington Road Racing experience. Specially rigged wheel chocks and soft ratchet ties prevent suspension fatigue.",
       icon: "Zap",
       badge: "Racer Heritage",
+      image: "/images/gallery-3.jpg",
     },
     {
       id: "watercraft",
@@ -96,6 +99,7 @@ export const siteContent = {
         "Full hitch inspection, safety chain reinforcement, and dual-strapped tie-downs for stable cross-country transit.",
       icon: "Anchor",
       badge: "Marine Transport",
+      image: "/images/gallery-2.jpg",
     },
     {
       id: "specialty-freight",
@@ -105,6 +109,7 @@ export const siteContent = {
         "Thorough moving-blanket padding, shrink wrap, and interior climate control so priceless family memories arrive intact.",
       icon: "PackageCheck",
       badge: "White Glove",
+      image: "/images/service-heirlooms.jpg",
     },
     {
       id: "expedited-crosscountry",
@@ -114,6 +119,7 @@ export const siteContent = {
         "Your cargo stays on one single truck from initial pickup to final destination with no reloading risks.",
       icon: "Truck",
       badge: "Direct Route",
+      image: "/images/service-highway.jpg",
     },
   ] as ServiceItem[],
 
@@ -124,8 +130,8 @@ export const siteContent = {
       icon: "UserCheck",
     },
     {
-      title: "100% Enclosed Heavy-Duty Rig",
-      desc: "Our commercial-grade enclosed trailer shields your prized investment from wind, hail, flying road gravel, and harsh weather.",
+      title: "100% Enclosed Trailer",
+      desc: "Our clean, weather-tight enclosed trailer shields your vehicle or heirloom from wind, hail, road gravel, and harsh weather.",
       icon: "ShieldCheck",
     },
     {
@@ -166,59 +172,59 @@ export const siteContent = {
   gallery: [
     {
       id: "1",
-      title: "C Five Heavy-Duty Hauler",
+      title: "Truck & Enclosed Trailer",
       category: "trucks",
       image: "/images/hero-truck.jpg",
-      description: "Our dedicated high-capacity heavy hauler and enclosed commercial trailer.",
+      description: "Clean pickup and weather-tight enclosed trailer ready for neighborhood pickup.",
     },
     {
       id: "2",
-      title: "Custom Enclosed Setup",
-      category: "trucks",
-      image: "/images/trailer.jpg",
-      description: "Equipped with interior tie-downs, winches, and soft-strap wheel chocks.",
+      title: "3-Wheelers & Custom Rides",
+      category: "vehicles",
+      image: "/images/gallery-3.jpg",
+      description: "Custom Polaris Slingshot strapped safely inside our enclosed trailer.",
     },
     {
       id: "3",
-      title: "Classic & Muscle Car Transport",
-      category: "vehicles",
+      title: "Scooters & Motorcycles",
+      category: "equipment",
       image: "/images/gallery-1.jpg",
-      description: "Door-to-door enclosed protection for rare collector vehicles.",
+      description: "Vespa scooter secured with wheel chocks, soft straps, and moving blankets.",
     },
     {
       id: "4",
-      title: "Powersports & Race Equipment",
+      title: "Jet Skis & Watercraft",
       category: "equipment",
-      image: "/images/gallery-2.jpg",
-      description: "Rigged specifically to haul performance bikes and recreational vehicles.",
+      image: "/images/gallery-6.jpg",
+      description: "Sea-Doo Spark strapped down and shielded inside the trailer.",
     },
     {
       id: "5",
-      title: "Multi-State Route Operation",
-      category: "operations",
-      image: "/images/gallery-3.jpg",
-      description: "Navigating mountain passes and highways across the United States.",
+      title: "Boats & Trailers",
+      category: "vehicles",
+      image: "/images/gallery-2.jpg",
+      description: "Cabin cruiser towed cross-country with full hitch and safety checks.",
     },
     {
       id: "6",
-      title: "Pristine Delivery Inspection",
-      category: "vehicles",
-      image: "/images/gallery-4.jpg",
-      description: "Thorough handover ensuring your shipment arrives in showroom condition.",
+      title: "Side-Door & Rear-Ramp Setup",
+      category: "trucks",
+      image: "/images/trailer.jpg",
+      description: "Easy-access enclosed trailer built for careful residential loading.",
     },
     {
       id: "7",
-      title: "Secure Cargo Fastening",
+      title: "Clean Wood-Lined Interior",
       category: "operations",
-      image: "/images/gallery-5.jpg",
-      description: "Non-marring straps and double-anchored rigging prevent any transit shift.",
+      image: "/images/gallery-4.jpg",
+      description: "Gentle ramp incline and clean interior for low-clearance cargo.",
     },
     {
       id: "8",
-      title: "Highway Endurance",
-      category: "trucks",
-      image: "/images/gallery-6.jpg",
-      description: "Dependable, scheduled long-distance transport with peace of mind.",
+      title: "In-Cab Camera Monitoring",
+      category: "operations",
+      image: "/images/gallery-5.jpg",
+      description: "Constant rear-camera visibility from the cab on open-trailer hauls.",
     },
   ] as GalleryItem[],
 

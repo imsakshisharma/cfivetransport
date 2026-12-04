@@ -34,7 +34,7 @@
   --badge-glow: rgba(217, 119, 6, 0.15);
 }
 
-/* Version B: Clean Light Modern Logistics (Crisp White, Slate & Highway Orange) */
+/* Version B: Clean Light Personal Transport (Crisp White, Slate & Subtle Warm Amber) */
 [data-theme="version-b"] {
   --font-heading: 'Montserrat', sans-serif;
   --font-body: 'Inter', sans-serif;
@@ -43,8 +43,8 @@
   --primary-hover: #1e293b;
   --primary-foreground: #ffffff;
 
-  --accent: #ea580c;
-  --accent-hover: #c2410c;
+  --accent: #b45309;
+  --accent-hover: #92400e;
   --accent-foreground: #ffffff;
 
   --surface: #ffffff;
@@ -63,7 +63,7 @@
   --nav-foreground: #0f172a;
 
   --hero-gradient: linear-gradient(135deg, rgba(248, 250, 252, 0.98) 0%, rgba(241, 245, 249, 0.95) 100%);
-  --badge-glow: rgba(234, 88, 12, 0.12);
+  --badge-glow: rgba(180, 83, 9, 0.08);
 }
 
 * {
@@ -122,4 +122,47 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.4);
   position: relative;
   background: #ffffff;
+}
+
+/* Subtle, professional motion utilities */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes routeDash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animate-hero-up {
+  animation: heroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-up-delay-1 {
+  animation: heroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+.animate-hero-up-delay-2 {
+  animation: heroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+
+.animate-route-dash {
+  animation: routeDash 1.6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-up,
+  .animate-hero-up-delay-1,
+  .animate-hero-up-delay-2,
+  .animate-route-dash {
+    animation: none;
+  }
 }

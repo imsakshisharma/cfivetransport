@@ -25,7 +25,7 @@ export const Hero: React.FC = () => {
       <div className="absolute inset-0 z-0">
         <Image
           src="/images/hero-truck.jpg"
-          alt="C Five Transport Heavy Duty Rig"
+          alt="C Five Transport Enclosed Trailer Rig"
           fill
           className="object-cover object-center opacity-30 mix-blend-luminosity scale-102"
           priority
@@ -119,10 +119,8 @@ export const Hero: React.FC = () => {
             <div className="pt-2 flex flex-wrap items-center gap-3 text-xs text-slate-400">
               <span className="flex items-center gap-1.5 text-slate-300 font-medium">
                 <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Fully Licensed &amp; Insured</span>
+                <span>Insured Owner-Operator</span>
               </span>
-              <span>&bull;</span>
-              <span>{siteContent.brand.dotNumber}</span>
               <span>&bull;</span>
               <span className="text-amber-400 font-semibold">5.0 ★ Rated Shipper</span>
             </div>

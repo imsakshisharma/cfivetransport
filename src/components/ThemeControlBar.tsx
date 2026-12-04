@@ -50,11 +50,11 @@ export const ThemeControlBar: React.FC<ThemeControlBarProps> = ({
             onClick={() => setTheme("version-b")}
             className={`px-2.5 py-1 rounded-md font-bold text-xs transition-all flex items-center gap-1.5 cursor-pointer ${
               theme === "version-b"
-                ? "bg-white text-orange-600 shadow border border-orange-500/40"
+                ? "bg-white text-slate-900 shadow border border-slate-300"
                 : "text-slate-400 hover:text-white"
             }`}
           >
-            <span className="w-2 h-2 rounded-full bg-orange-600 shrink-0"></span>
+            <span className="w-2 h-2 rounded-full bg-amber-600 shrink-0"></span>
             <span>Version B</span>
           </button>
         </div>

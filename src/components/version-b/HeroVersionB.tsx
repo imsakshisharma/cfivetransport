@@ -2,79 +2,56 @@
 
 import React from "react";
 import Image from "next/image";
-import {
-  ShieldCheck,
-  Phone,
-  ArrowRight,
-  CheckCircle2,
-  Truck,
-  Sparkles,
-} from "lucide-react";
+import { Phone, ArrowRight, CheckCircle2, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import { siteContent } from "@/data/content";
 
 export const HeroVersionB: React.FC = () => {
   return (
-    <section id="hero" className="relative bg-gradient-to-b from-white via-slate-50 to-white text-slate-900 overflow-hidden py-16 lg:py-24 border-b border-slate-200">
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 w-full max-w-full overflow-hidden">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
-          {/* Left Column: Authentic Copy & Actions */}
-          <div className="lg:col-span-7 space-y-5 sm:space-y-6">
-            {/* Simple text above title */}
-            <p className="text-xs sm:text-sm font-bold tracking-wider text-orange-600 uppercase">
-              {siteContent.brand.tagline}
-            </p>
+    <section id="hero" className="relative bg-gradient-to-b from-white via-slate-50/70 to-white text-slate-900 overflow-hidden py-12 lg:py-20 border-b border-slate-200">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full max-w-full overflow-hidden">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          {/* Left Column: Warm, Straightforward Copy */}
+          <div className="lg:col-span-6 space-y-5">
+            <div className="space-y-4 animate-hero-up">
+              <p className="text-xs sm:text-sm font-semibold tracking-wide text-amber-700 uppercase">
+                {siteContent.brand.tagline}
+              </p>
 
-            {/* Main Headline */}
-            <h1 className="text-2xl sm:text-4xl lg:text-6xl font-black tracking-tight text-slate-950 leading-tight break-words">
-              Specialized Enclosed Vehicle &amp;{" "}
-              <span className="text-orange-600">High-Value Cargo</span>{" "}
-              Transport.
-            </h1>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-950 leading-tight">
+                Personal, Enclosed Transport You Can Count On.
+              </h1>
 
-            {/* Subtitle */}
-            <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal max-w-xl">
-              Door-to-door nationwide enclosed relocation for classic automobiles, exotic sports cars, race bikes, and precious family heirlooms. Managed and driven personally by Andrew with zero middlemen.
-            </p>
+              <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+                Door-to-door enclosed transport for classic cars, motorcycles, watercraft, and family heirlooms — personally handled by Andrew from pickup to delivery.
+              </p>
+            </div>
 
-            {/* Key benefits list */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-sm font-semibold text-slate-800">
-              <div className="flex items-center gap-2.5">
-                <div className="p-1 rounded-full bg-orange-100 text-orange-600 shrink-0">
-                  <CheckCircle2 className="w-4 h-4" />
-                </div>
-                <span>Direct Owner-Operator Care</span>
+            {/* Simple 3-point reassurance */}
+            <div className="flex flex-wrap gap-x-5 gap-y-2.5 pt-1 text-sm font-medium text-slate-700 animate-hero-up-delay-1">
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-slate-900 shrink-0" />
+                <span>Direct Owner-Operator</span>
               </div>
-              <div className="flex items-center gap-2.5">
-                <div className="p-1 rounded-full bg-orange-100 text-orange-600 shrink-0">
-                  <CheckCircle2 className="w-4 h-4" />
-                </div>
-                <span>100% Enclosed Air-Ride Rig</span>
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-slate-900 shrink-0" />
+                <span>100% Enclosed Trailer</span>
               </div>
-              <div className="flex items-center gap-2.5">
-                <div className="p-1 rounded-full bg-orange-100 text-orange-600 shrink-0">
-                  <CheckCircle2 className="w-4 h-4" />
-                </div>
-                <span>Milestone Photo &amp; SMS Check-ins</span>
-              </div>
-              <div className="flex items-center gap-2.5">
-                <div className="p-1 rounded-full bg-orange-100 text-orange-600 shrink-0">
-                  <CheckCircle2 className="w-4 h-4" />
-                </div>
-                <span>Zero Depot Shuffles (Single Truck)</span>
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-slate-900 shrink-0" />
+                <span>Photo &amp; Text Updates</span>
               </div>
             </div>
 
             {/* CTAs */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2 animate-hero-up-delay-2">
               <a href="#quote" className="w-full sm:w-auto">
                 <Button
                   size="lg"
-                  className="w-full sm:w-auto bg-orange-600 hover:bg-orange-700 text-white font-bold text-base py-6 px-8 rounded-xl shadow-lg shadow-orange-600/20 hover:shadow-xl gap-2 cursor-pointer"
+                  className="group w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-white font-semibold text-base py-6 px-7 rounded-xl shadow-md hover:shadow-lg transition-all duration-200 gap-2 cursor-pointer"
                 >
-                  <span>Request a Free Quote</span>
-                  <ArrowRight className="w-5 h-5" />
+                  <span>Request a Quote</span>
+                  <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
                 </Button>
               </a>
 
@@ -85,82 +62,45 @@ export const HeroVersionB: React.FC = () => {
                 <Button
                   variant="outline"
                   size="lg"
-                  className="w-full sm:w-auto border-2 border-slate-300 hover:border-slate-400 bg-white text-slate-900 font-bold text-base py-6 px-6 rounded-xl gap-2 cursor-pointer"
+                  className="w-full sm:w-auto border border-slate-300 hover:border-slate-400 bg-white text-slate-900 font-semibold text-base py-6 px-6 rounded-xl gap-2 transition-all duration-200 hover:shadow-sm cursor-pointer"
                 >
-                  <Phone className="w-5 h-5 text-orange-600" />
-                  <span>Call {siteContent.brand.displayPhone}</span>
+                  <Phone className="w-4 h-4 text-amber-700" />
+                  <span>Call or Text {siteContent.brand.displayPhone}</span>
                 </Button>
               </a>
             </div>
 
-            {/* Trust note */}
-            <div className="pt-2 flex items-center gap-3 text-xs text-slate-500">
+            {/* Quiet Trust Line */}
+            <div className="pt-1 flex items-center gap-2.5 text-xs text-slate-500 animate-hero-up-delay-2">
               <span className="flex items-center gap-1 font-semibold text-slate-700">
-                <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                <span>Fully Licensed &amp; Insured</span>
+                <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
+                <span>5.0 Rated by Customers</span>
               </span>
               <span>&bull;</span>
-              <span>{siteContent.brand.dotNumber}</span>
-              <span>&bull;</span>
-              <span>5.0 ★ Rated Shipper</span>
+              <span>Nationwide Door-to-Door</span>
             </div>
           </div>
 
-          {/* Right Column: Clean Framed Photo Showcase (NO FORM IN BANNER!) */}
-          <div className="lg:col-span-5 relative">
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-4/3 sm:aspect-16/11 bg-slate-100">
+          {/* Right Column: Clean Photo of Truck & Enclosed Trailer */}
+          <div className="lg:col-span-6 relative animate-hero-up-delay-1">
+            <div className="group relative rounded-2xl overflow-hidden shadow-lg border border-slate-200 aspect-16/10 bg-slate-100">
               <Image
                 src="/images/hero-truck.jpg"
-                alt="C Five Transport Heavy Duty Truck and Enclosed Trailer"
+                alt="C Five Transport Pickup Truck and Enclosed Trailer"
                 fill
-                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-103"
                 priority
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
-
-              {/* Top floating pill */}
-              <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3.5 py-1.5 rounded-full shadow-md text-xs font-bold text-slate-900 flex items-center gap-2 border border-slate-200">
-                <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-                <span>Active Routes Nationwide</span>
-              </div>
-
-              {/* Bottom caption overlay */}
-              <div className="absolute bottom-4 left-4 right-4 p-4 rounded-2xl bg-white/95 backdrop-blur-md border border-slate-200 shadow-lg text-slate-900">
-                <div className="flex items-center justify-between">
-                  <div>
-                    <div className="text-xs font-bold uppercase tracking-wider text-orange-600">
-                      Our Setup
-                    </div>
-                    <div className="text-sm font-bold text-slate-950">
-                      Heavy-Duty Hauler &amp; Enclosed Trailer
-                    </div>
-                  </div>
-                  <span className="text-xs font-mono font-bold bg-slate-100 text-slate-700 px-2.5 py-1 rounded-lg">
-                    100% Enclosed
-                  </span>
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
+              <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white">
+                <div>
+                  <p className="text-sm font-bold">Andrew&apos;s Truck &amp; Enclosed Trailer</p>
+                  <p className="text-xs text-slate-200">Clean, weather-tight residential pickup &amp; delivery</p>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-      </div>
-
-      {/* Clean Stats Ribbon */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 pt-8 border-t border-slate-200">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center sm:text-left">
-          {siteContent.stats.map((stat, idx) => (
-            <div key={idx} className="space-y-1">
-              <div className="text-2xl sm:text-3xl font-black text-orange-600 tracking-tight">
-                {stat.value}
-              </div>
-              <div className="text-xs sm:text-sm font-bold text-slate-900">
-                {stat.label}
-              </div>
-              <div className="text-[11px] text-slate-500 hidden sm:block">
-                {stat.sub}
-              </div>
-            </div>
-          ))}
         </div>
       </div>
     </section>

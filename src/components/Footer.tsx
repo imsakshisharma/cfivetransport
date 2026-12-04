@@ -30,7 +30,7 @@ export const Footer: React.FC = () => {
             </p>
             <div className="flex items-center gap-2 text-xs text-slate-300">
               <ShieldCheck className="w-4 h-4 text-emerald-400" />
-              <span>{siteContent.brand.dotNumber}</span>
+              <span>Insured Owner-Operator &bull; All 50 States</span>
             </div>
           </div>
 
