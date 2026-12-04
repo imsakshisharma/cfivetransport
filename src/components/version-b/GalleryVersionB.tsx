@@ -10,10 +10,16 @@ export const GalleryVersionB: React.FC = () => {
   const [selectedImage, setSelectedImage] = useState<GalleryItem | null>(null);
 
   const heroItem = siteContent.gallery[0];
-  const sideItems = [siteContent.gallery[5], siteContent.gallery[2]];
-  const bottomItems = [
+  const sideItems = [siteContent.gallery[5], siteContent.gallery[8]];
+  const middleItems = [
+    siteContent.gallery[9],
     siteContent.gallery[4],
     siteContent.gallery[1],
+  ];
+  const extraItems = [
+    siteContent.gallery[10],
+    siteContent.gallery[11],
+    siteContent.gallery[12],
     siteContent.gallery[3],
   ];
 
@@ -30,7 +36,7 @@ export const GalleryVersionB: React.FC = () => {
             </h2>
           </div>
           <p className="text-sm text-slate-600 max-w-md">
-            Real photos of our pickup, weather-tight enclosed trailer, and the vehicles, bikes, and watercraft we safely deliver.
+            Real photos of our pickup, weather-tight enclosed trailer, and the collector motorcycles, boats, and rides we safely deliver.
           </p>
         </Reveal>
 
@@ -97,9 +103,9 @@ export const GalleryVersionB: React.FC = () => {
             </div>
           </div>
 
-          {/* Bottom Row: 3 Equal Photo Cards */}
+          {/* Middle Row: 3 Equal Photo Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-            {bottomItems.map((item) => (
+            {middleItems.map((item) => (
               <div
                 key={item.id}
                 onClick={() => setSelectedImage(item)}
@@ -110,6 +116,33 @@ export const GalleryVersionB: React.FC = () => {
                   alt={item.title}
                   fill
                   sizes="(max-width: 640px) 100vw, 33vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white gap-3">
+                  <div>
+                    <h4 className="text-sm font-bold">{item.title}</h4>
+                    <p className="text-[11px] text-slate-200 line-clamp-1">{item.description}</p>
+                  </div>
+                  <Maximize2 className="w-4 h-4 opacity-75 group-hover:opacity-100 shrink-0" />
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Additional Collector Haul Highlights: 4-Column Row */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {extraItems.map((item) => (
+              <div
+                key={item.id}
+                onClick={() => setSelectedImage(item)}
+                className="relative rounded-3xl overflow-hidden aspect-4/3 bg-slate-200 border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer group"
+              >
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />

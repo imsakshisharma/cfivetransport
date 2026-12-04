@@ -17,7 +17,7 @@ const journeySteps = [
     step: "02",
     title: "Careful Loading",
     desc: "Gentle ramps, soft straps, and blankets lock your cargo safely inside.",
-    image: "/images/gallery-1.jpg",
+    image: "/images/client-sacred-cow-bike.jpg",
     icon: <KeyRound className="w-4 h-4" />,
   },
   {

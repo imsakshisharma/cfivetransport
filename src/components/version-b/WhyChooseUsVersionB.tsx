@@ -12,8 +12,8 @@ const reasons = [
   },
   {
     title: "Clean Enclosed Trailer",
-    desc: "Weather-tight protection with gentle ramps for low-clearance rides.",
-    image: "/images/gallery-4.jpg",
+    desc: "Weather-tight protection with Condor wheel chocks and E-track rails.",
+    image: "/images/client-bikes-trailer-2.jpg",
   },
   {
     title: "Soft Straps & Padding",
